@@ -9,7 +9,7 @@ Pages are rendered on the server from EJS templates. Players live in MongoDB whe
 - Node.js 22 in the Nixpacks build (`nixpacks.toml`).
 - Express 5.3.0 for routing and the HTTP server
 - EJS 7.0.2 templates in `views/`
-- Mongoose 9.12.1 for the `Player` model in `models/player.js`
+- Mongoose 9.13.5 for the `Player` model in `models/player.js`
 - Morgan 1.12.1 for request logging
 - dotenv 18.0.10 loads a `.env` file at startup
 
